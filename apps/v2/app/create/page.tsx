@@ -1,0 +1,33 @@
+import type { Metadata } from "next"
+import { CreateCustomizer } from "./customizer"
+
+const title = "Create Custom UI Theme & Components"
+const description =
+  "Customize everything. Pick your style, base color, font, icons, and radius — then create your own custom version of HinthKIT for React Native and Expo."
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: {
+    canonical: "/create",
+  },
+  openGraph: {
+    title,
+    description,
+    url: "/create",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
+}
+
+export default function CreatePage() {
+  return (
+    <div className="flex-1 flex flex-col min-h-0 w-full bg-background">
+      <CreateCustomizer />
+    </div>
+  )
+}

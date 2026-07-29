@@ -1,0 +1,4 @@
+{
+  "title": "Get Started",
+  "pages": ["index", "installation", "manual", "hnkt-json", "theming", "charts", "typography", "cli", "skills", "dark-mode", "expo-router", "changelog"]
+}
