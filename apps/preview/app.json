@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "oooooo",
-    "slug": "oooooo",
+    "name": "hinthkit",
+    "slug": "hinthkit",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "oooooo",
+    "scheme": "hinthkit",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
@@ -46,9 +46,9 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "196ad478-565b-467a-931f-c0d70e273fc5"
+        "projectId": "faca517f-2f2a-464a-a54f-14aa9e8bc45f"
       }
     },
-    "owner": "xedolo6142"
+    "owner": "mobdevdz"
   }
 }

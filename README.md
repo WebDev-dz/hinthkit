@@ -75,8 +75,8 @@ npm install -g pnpm
 Clone the repository and install all workspace dependencies:
 
 ```sh
-git clone https://github.com/hinthkit/ui.git
-cd ui
+git clone https://github.com/WebDev-dz/hinthkit.git
+cd hinthkit
 pnpm install
 ```
 

@@ -24,7 +24,7 @@ describe("runInit", () => {
 
   beforeEach(async () => {
     // Save original env var
-    originalEnvTemplateDir = process.env.LOVDA_TEMPLATE_DIR
+    originalEnvTemplateDir = process.env.HINTHKIT_TEMPLATE_DIR
     originalEnvUserAgent = process.env.npm_config_user_agent
 
     // Create temporary workspace directories
@@ -32,9 +32,9 @@ describe("runInit", () => {
     mockTemplateDir = await mkdtemp(path.join(os.tmpdir(), "hinth-test-template-"))
 
     // Set environment variable to use mock template dir
-    process.env.LOVDA_TEMPLATE_DIR = mockTemplateDir
+    process.env.HINTHKIT_TEMPLATE_DIR = mockTemplateDir
     delete process.env.npm_config_user_agent
-    process.env.LOVDA_REGISTRY_URL = path.resolve(__dirname, "../../../../apps/v2/public/r")
+    process.env.HINTHKIT_REGISTRY_URL = path.resolve(__dirname, "../../../../apps/v2/public/r")
 
     // Write a dummy file and package.json to the template directory
     await writeFile(
@@ -75,11 +75,11 @@ describe("runInit", () => {
   afterEach(async () => {
     // Restore env var
     if (originalEnvTemplateDir === undefined) {
-      delete process.env.LOVDA_TEMPLATE_DIR
+      delete process.env.HINTHKIT_TEMPLATE_DIR
     } else {
-      process.env.LOVDA_TEMPLATE_DIR = originalEnvTemplateDir
+      process.env.HINTHKIT_TEMPLATE_DIR = originalEnvTemplateDir
     }
-    delete process.env.LOVDA_REGISTRY_URL
+    delete process.env.HINTHKIT_REGISTRY_URL
     if (originalEnvUserAgent === undefined) {
       delete process.env.npm_config_user_agent
     } else {
@@ -209,7 +209,7 @@ describe("runInit", () => {
   })
 
   it("should sparse-clone the selected engine and Expo SDK directory", async () => {
-    delete process.env.LOVDA_TEMPLATE_DIR
+    delete process.env.HINTHKIT_TEMPLATE_DIR
     let clonePath = ""
 
     vi.mocked(execa).mockImplementation((async (command: any, args: any[] = []) => {

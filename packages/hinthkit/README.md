@@ -66,7 +66,7 @@ Components are resolved from the registry at `https://hinthkit.vercel.app/r`. Yo
 different registry (a URL, or a local folder for development) with:
 
 ```sh
-LOVDA_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
+HINTHKIT_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
 ```
 
 ## Links

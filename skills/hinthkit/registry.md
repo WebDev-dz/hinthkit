@@ -8,14 +8,14 @@ hinthkit is a **consumer** of a hosted registry — it does not author registrie
 
 ## Registry URL
 
-Default: `https://hinthkit.vercel.app/r`. Override with the `LOVDA_REGISTRY_URL` environment variable — a URL, or a local folder for development:
+Default: `https://hinthkit.vercel.app/r`. Override with the `HINTHKIT_REGISTRY_URL` environment variable — a URL, or a local folder for development:
 
 ```bash
-LOVDA_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
-LOVDA_REGISTRY_URL=/abs/path/to/registry/r npx hinthkit@latest add button   # local dir or file://
+HINTHKIT_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
+HINTHKIT_REGISTRY_URL=/abs/path/to/registry/r npx hinthkit@latest add button   # local dir or file://
 ```
 
-When run from inside the hinthkit monorepo, the CLI also auto-detects a locally served registry (`apps/v2/public/r`) if `LOVDA_REGISTRY_URL` is unset.
+When run from inside the hinthkit monorepo, the CLI also auto-detects a locally served registry (`apps/v2/public/r`) if `HINTHKIT_REGISTRY_URL` is unset.
 
 ## Item Resolution Path
 

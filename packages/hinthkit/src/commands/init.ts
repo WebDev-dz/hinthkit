@@ -30,9 +30,9 @@ const __dirname = path.dirname(__filename)
 // The GitHub repository that hosts the starter templates. Templates live
 // under `packages/templates/<styleEngine>/<expoVersion>` in this repo and are fetched at
 // runtime via a sparse checkout (shadcn-style), so they are not bundled with
-// the published CLI. Override with LOVDA_GITHUB_URL for forks/testing.
+// the published CLI. Override with HINTHKIT_GITHUB_URL for forks/testing.
 const GITHUB_REPO_URL =
-  process.env.LOVDA_GITHUB_URL ?? "https://github.com/hinthkit/ui.git"
+  process.env.HINTHKIT_GITHUB_URL ?? "https://github.com/WebDev-dz/hinthkit.git"
 
 const TEMPLATE_EXPO_VERSIONS = ["54", "57"] as const
 type TemplateExpoVersion = (typeof TEMPLATE_EXPO_VERSIONS)[number]
@@ -105,7 +105,7 @@ export const init = new Command()
 
 // Materialize the starter template into a local directory.
 //
-// - LOVDA_TEMPLATE_DIR (local dev/testing): use a local template directory.
+// - HINTHKIT_TEMPLATE_DIR (local dev/testing): use a local template directory.
 //   The versioned engine-scoped subdir (`<dir>/<styleEngine>/<expoVersion>`) is
 //   preferred, falling back to a direct template directory for compatibility.
 // - Otherwise: sparse-clone only
@@ -118,7 +118,7 @@ async function materializeTemplate(
   styleEngine: "nativewind" | "uniwind",
   expoVersion: TemplateExpoVersion
 ): Promise<{ dir: string; cleanup: () => void }> {
-  const localTemplateDir = process.env.LOVDA_TEMPLATE_DIR
+  const localTemplateDir = process.env.HINTHKIT_TEMPLATE_DIR
   if (localTemplateDir) {
     const candidates = [
       path.resolve(localTemplateDir, styleEngine, expoVersion),
@@ -573,7 +573,7 @@ export async function runInit(options: z.infer<typeof initOptionsSchema>) {
     chartColor = chartColorResponse.chartColor
   }
 
-  // Materialize the template locally: use LOVDA_TEMPLATE_DIR for local
+  // Materialize the template locally: use HINTHKIT_TEMPLATE_DIR for local
   // development, otherwise sparse-clone it from GitHub (shadcn-style).
   const { dir: templateDir, cleanup: cleanupTemplate } =
     await materializeTemplate(styleEngine, expoVersion)
@@ -1904,8 +1904,8 @@ export async function regenerateProjectCss(opts: {
 }
 
 function getRegistryUrl(): string {
-  if (process.env.LOVDA_REGISTRY_URL) {
-    return process.env.LOVDA_REGISTRY_URL
+  if (process.env.HINTHKIT_REGISTRY_URL) {
+    return process.env.HINTHKIT_REGISTRY_URL
   }
 
   // Try to find the locally served registry (apps/v2/public/r) in the workspace

@@ -1,1 +1,1 @@
-export const REGISTRY_URL = process.env.LOVDA_REGISTRY_URL || 'https://hinthkit.vercel.app/r';
+export const REGISTRY_URL = process.env.HINTHKIT_REGISTRY_URL || 'https://hinthkit.vercel.app/r';

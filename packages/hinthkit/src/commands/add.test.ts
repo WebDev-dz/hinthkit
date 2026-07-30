@@ -21,13 +21,13 @@ describe("runAdd", () => {
 
   beforeEach(async () => {
     // Save original env var
-    originalEnvRegistryUrl = process.env.LOVDA_REGISTRY_URL
+    originalEnvRegistryUrl = process.env.HINTHKIT_REGISTRY_URL
 
     // Create temporary workspace directory
     tempCwd = await mkdtemp(path.join(os.tmpdir(), "hinth-test-add-cwd-"))
 
-    // Point LOVDA_REGISTRY_URL to the locally served registry (apps/v2/public/r)
-    process.env.LOVDA_REGISTRY_URL = path.resolve(__dirname, "../../../../apps/v2/public/r")
+    // Point HINTHKIT_REGISTRY_URL to the locally served registry (apps/v2/public/r)
+    process.env.HINTHKIT_REGISTRY_URL = path.resolve(__dirname, "../../../../apps/v2/public/r")
 
     vi.mocked(execa).mockResolvedValue({} as any)
   })
@@ -35,9 +35,9 @@ describe("runAdd", () => {
   afterEach(async () => {
     // Restore env var
     if (originalEnvRegistryUrl === undefined) {
-      delete process.env.LOVDA_REGISTRY_URL
+      delete process.env.HINTHKIT_REGISTRY_URL
     } else {
-      process.env.LOVDA_REGISTRY_URL = originalEnvRegistryUrl
+      process.env.HINTHKIT_REGISTRY_URL = originalEnvRegistryUrl
     }
 
     vi.clearAllMocks()

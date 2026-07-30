@@ -205,7 +205,7 @@ npx hinthkit@latest present
 npx hinthkit@latest present --json
 
 # Point at a different registry (dev/self-hosted).
-LOVDA_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
+HINTHKIT_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
 ```
 
 **Named presets:** `new-york`, `default`, `luma`, `lyra`, `maia`, `mira`, `nova`, `rhea`, `sera`, `vega`

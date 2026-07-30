@@ -156,11 +156,11 @@ A preset bundles: `style`, `baseColor`, `theme` (accent/primary), `chartColor`, 
 
 ## Registry Override
 
-Components resolve from `https://hinthkit.vercel.app/r` by default. Override with the `LOVDA_REGISTRY_URL` environment variable (a URL, or a local folder for development):
+Components resolve from `https://hinthkit.vercel.app/r` by default. Override with the `HINTHKIT_REGISTRY_URL` environment variable (a URL, or a local folder for development):
 
 ```bash
-LOVDA_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
-LOVDA_REGISTRY_URL=/abs/path/to/local/r     npx hinthkit@latest add button
+HINTHKIT_REGISTRY_URL=https://your-registry/r npx hinthkit@latest add button
+HINTHKIT_REGISTRY_URL=/abs/path/to/local/r     npx hinthkit@latest add button
 ```
 
 The CLI fetches each item from `<registry>/styles/<styleEngine>/<style>/<name>.json`. See [registry.md](./registry.md).

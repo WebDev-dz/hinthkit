@@ -47,11 +47,11 @@ To test your local CLI changes:
    ```
 2. Run the built CLI against a scratch/temporary folder, directing it to your local registry files:
    ```bash
-   LOVDA_REGISTRY_URL=/absolute/path/to/apps/v2/public/r node packages/hinthkit/dist/index.js init
+   HINTHKIT_REGISTRY_URL=/absolute/path/to/apps/v2/public/r node packages/hinthkit/dist/index.js init
    ```
 3. Add a component:
    ```bash
-   LOVDA_REGISTRY_URL=/absolute/path/to/apps/v2/public/r node packages/hinthkit/dist/index.js add button
+   HINTHKIT_REGISTRY_URL=/absolute/path/to/apps/v2/public/r node packages/hinthkit/dist/index.js add button
    ```
 4. Run CLI unit tests:
    ```bash
@@ -65,7 +65,7 @@ apps/v2/public/r/styles/<engine>/<style>/<component>.json
 ```
 - `<engine>` is `nativewind` or `uniwind`.
 - `<style>` is `default`, `new-york`, etc.
-- Locally, the CLI reads directly from the registry folder on disk via the `LOVDA_REGISTRY_URL` environment variable.
+- Locally, the CLI reads directly from the registry folder on disk via the `HINTHKIT_REGISTRY_URL` environment variable.
 
 ## Publishing Releases (Maintainers Only)
 To publish prerelease versions of the CLI during the beta phase:

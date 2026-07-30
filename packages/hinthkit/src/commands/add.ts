@@ -560,8 +560,8 @@ function rewriteImports(content: string, userAliases: Record<string, string>): s
   const componentsAlias = normalizeAlias(userAliases.components || "@/components")
   const utilsAlias = normalizeAlias(userAliases.utils || "@/lib/utils")
 
-  const uiToken = "__LOVDA_UI_ALIAS__"
-  const utilsToken = "__LOVDA_UTILS_ALIAS__"
+  const uiToken = "__HINTHKIT_UI_ALIAS__"
+  const utilsToken = "__HINTHKIT_UTILS_ALIAS__"
 
   let result = content
     // Normalize monorepo registry imports and older generated registry imports.
@@ -597,8 +597,8 @@ function getPackageManager(cwd: string): "npm" | "yarn" | "pnpm" | "bun" {
 }
 
 function getRegistryUrl(): string {
-  if (process.env.LOVDA_REGISTRY_URL) {
-    return process.env.LOVDA_REGISTRY_URL
+  if (process.env.HINTHKIT_REGISTRY_URL) {
+    return process.env.HINTHKIT_REGISTRY_URL
   }
 
   // Try to find the locally served registry (apps/v2/public/r) in the workspace
